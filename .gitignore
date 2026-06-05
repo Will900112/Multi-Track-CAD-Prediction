@@ -1,0 +1,13 @@
+# Data directory (contains confidential patient data — never commit)
+data/
+
+# Training output
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
